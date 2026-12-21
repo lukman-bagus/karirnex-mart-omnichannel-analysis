@@ -1,4 +1,4 @@
-# KarirNex Mart — Omnichannel Retail Performance Analysis
+# KarirNex Mart - Omnichannel Retail Performance Analysis
 
 **Objective:** Evaluate omnichannel retail and FMCG performance across channels, cities, products, and fulfillment statuses to identify revenue leaks, margin risks, and operational bottlenecks.
 
@@ -27,7 +27,7 @@ KarirNex Mart needed a clear view of revenue, profitability, channel performance
 
 ### Looker Studio - FMCG Sales & Fulfillment Dashboard
 - **875.6M total sales**, **20.0K transactions**, **39.9K products sold**, **25.2% sales success rate**.
-- **5,089 failed orders vs 5,043 successful** — a major fulfillment/checkout anomaly.
+- **5,089 failed orders vs 5,043 successful** a major fulfillment/checkout anomaly.
 - **Makanan** led category sales at **334.2M**; **Kopi** was the top product at **134.1M**.
 - **Prescriptive:** automate alerts for failed orders and audit return/pending queues.
 
