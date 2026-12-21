@@ -22,13 +22,13 @@ KarirNex Mart needed a clear view of revenue, profitability, channel performance
 ### Tableau - Profitability & Product Story
 - **Rp773.0M revenue**, **Rp237.9M profit**, **30.8% profit ratio**.
 - **Minyak Goreng** was the biggest revenue contributor but had the **lowest profit margin**.
-- Top-performing product **Pembersih Wajah 100g** had a **low average rating** — a quality/service risk.
-- Offline sales dropped sharply in **April 2025**; revenue was uneven across cities.
+- Top-performing product **Pembersih Wajah 100g** had a **low average rating**, a quality/service risk.
+- Offline sales dropped sharply in **April 2025**, revenue was uneven across cities.
 
 ### Looker Studio - FMCG Sales & Fulfillment Dashboard
 - **875.6M total sales**, **20.0K transactions**, **39.9K products sold**, **25.2% sales success rate**.
 - **5,089 failed orders vs 5,043 successful** a major fulfillment/checkout anomaly.
-- **Makanan** led category sales at **334.2M**; **Kopi** was the top product at **134.1M**.
+- **Makanan** led category sales at **334.2M** and **Kopi** was the top product at **134.1M**.
 - **Prescriptive:** automate alerts for failed orders and audit return/pending queues.
 
 ## 💡 Recommendations
